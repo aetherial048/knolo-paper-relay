@@ -1,0 +1,31 @@
+Paper Relay
+Copyright 2026 aetherial048
+Original work made with OpenAI Codex and released under Apache License 2.0.
+
+The offline HTML contains the following third-party components. The complete
+license texts are available in the Guide under Credits and licenses.
+
+KnoLo Core
+Copyright (c) 2025 Sam Paniagua
+Apache License 2.0
+https://github.com/HiveForensics-AI/knolo-core
+
+ZXing-C++ and ZXingWasm.cpp (reader)
+Apache License 2.0
+https://github.com/zxing-cpp/zxing-cpp
+https://github.com/Sec-ant/zxing-wasm
+
+zxing-wasm
+Copyright (c) 2023 Ze-Zheng Wu
+MIT License
+
+uqr
+Copyright (c) Project Nayuki
+Copyright (c) 2023 Anthony Fu
+MIT License
+https://github.com/unjs/uqr
+
+fflate
+Copyright (c) 2026 Arjun Barrett
+MIT License
+https://github.com/101arrowz/fflate

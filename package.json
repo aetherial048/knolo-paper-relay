@@ -1,0 +1,35 @@
+{
+  "name": "knolo-paper-relay",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "description": "Move a Knolo image and its query receipt across an offline gap on one printed sheet.",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "capture": "node scripts/capture.mjs",
+    "verify": "node scripts/verify.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/relay.test.mjs",
+    "check:browser": "npm run build && node scripts/browser.mjs",
+    "check:pdf": "node scripts/print-check.mjs",
+    "check": "npm run verify && npm test && npm run build"
+  },
+  "dependencies": {
+    "@knolo/box": "0.1.4",
+    "@knolo/cli": "6.2.13",
+    "@knolo/core": "6.2.7",
+    "@knolo/mcp": "0.2.6",
+    "fflate": "0.8.4",
+    "uqr": "0.1.3",
+    "zxing-wasm": "3.1.9"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright-core": "1.66.1",
+    "pngjs": "7.0.0",
+    "prettier": "3.6.2"
+  }
+}
